@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Elyes 👋
 
-<!--
-**zwaaz/zwaaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Intelligence student based in Tunisia, looking for a PFE internship in BI / Data.
 
-Here are some ideas to get you started:
+## What I work with
+- SQL & PL/SQL (Oracle)
+- PHP, MySQL, Bootstrap 5
+- Business Intelligence: data warehouse design, ETL, dashboards
+- Currently rebuilding my Power BI skills through projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **AZCO Consulting platform**: recruitment platform connecting Tunisian candidates with employers abroad (PHP / MySQL, admin panel, trilingual FR/EN/AR)
+- **Power BI dashboard** (coming soon)
+
+## Contact
+[LinkedIn link] · [email]
