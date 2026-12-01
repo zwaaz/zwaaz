@@ -13,4 +13,4 @@ Business Intelligence student based in Tunisia, looking for a PFE internship in 
 - **Power BI dashboard** (coming soon)
 
 ## Contact
-[LinkedIn link] · [email]
+[https://www.linkedin.com/in/elyes-zouaoui-253486322] · [elyeez070@gmail.com]
